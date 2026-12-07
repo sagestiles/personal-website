@@ -5,9 +5,16 @@ const CrapsMainSection = "craps-main-section"
 
 function RegisterCrapsGamePlayer() {
     let Crapsusername = document.getElementById(CrapsUsernameInput).value
-    alert(Crapsusername + " has been registered to play the Craps Game!")
-    RemoveRegistrationPane()
-    ShowMainGameSection()
+    
+    //Username validation check
+    let FirstCharIsDigitRegex = /^[0-9]|[^a-zA-Z0-9_]/g
+    
+    if (Crapsusername.length < 5 || FirstCharIsDigitRegex.test(Crapsusername)) {
+        alert("username must be at least 5 characters long, alphanumeric and underscores only, no spaces, and cannot start with a number")
+    }else {
+        RemoveRegistrationPane()
+        ShowMainGameSection()
+    }
 }
 
 function RemoveRegistrationPane() {
