@@ -7,7 +7,7 @@
 
 
 #Craps-game {
-  background-image: url(../images/Casino.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../images/Casino.jpg);
   background-position: center-top;
   color: white;
   padding: 1px;
@@ -17,35 +17,38 @@
   margin-bottom: var(--title-margin-bottom);
   margin-top: calc(calc(100vh - var(--height-scale) - var(--title-margin-bottom) - var(--game-title-font-size)) / 2);
   font-size: var(--game-title-font-size);
+  color: #ffd700;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95);
 }
 .craps-game-container {
     width: var(--width-scale);
     height: var(--height-scale);
     border: 2px solid white;
     margin: 0 auto;
+    padding-top: 1px;
     background-image: url(../images/Table.jpg);
     background-size: cover;
     background-position: center;
 }
 #craps-game-registration-pane {
     text-align: center;
-    margin-top: 50px;
+    margin-top: calc(var(--height-scale) * 0.25);
+    font-size: calc(var(--game-title-font-size) * 0.5);
 }
 .craps-registration-input {
     background: none;
     border: none;
     border-bottom: 1px solid white;
-    margin-top: 20px;
+    margin: calc(var(--height-scale) * 0.1) 0;
     color: white;
-    font-size: 20px;
+    font-size: calc(var(--game-title-font-size) * 0.5);
     text-align: center;
 }
 .craps-registration-input:focus {
-    outline-width: none;
+    outline-width: 0;
+    outline: none;
 }
-.craps-registration-button {
-    margin-top: 20px;
-}
+
 .craps-registration-button:hover {
     cursor: pointer;
     font-weight: bold;
@@ -57,10 +60,11 @@
 
 .craps-main-section-stats {
     text-align: center;
-    margin-top: 50px;
+    margin-top: calc(var(--height-scale) * 0.28);
+    font-size: calc(var(--game-title-font-size) * 0.45);
 }
 
 #craps-stats-money-container {
-    margin: 20px 0 40px 0;
-    font-size: 30px;
+    margin-top: calc(var(--height-scale) * 0.08);
+    font-size: calc(var(--game-title-font-size) * 0.55);
 }
