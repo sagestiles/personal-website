@@ -13,6 +13,11 @@ const CrapsStatsUserName = "craps-user-name"
 const CrapsStatsUserMoney = "craps-user-money"
 const CrapsStatsUserRounds = "craps-user-rounds"
 
+// In-game Variables
+let currentMoney = StartingMoney
+let currentRoundsPlayed = StartingRoundsPlayed
+
+
 function RegisterCrapsGamePlayer() {
      Crapsusername = document.getElementById(CrapsUsernameInput).value
     
@@ -39,8 +44,10 @@ function ShowMainGameSection() {
 
 function SetUpFirstRound() {
     document.getElementById(CrapsStatsUserName).innerHTML = Crapsusername
-    StatsMoneyUpdate(StartingMoney)
-    StatsRoundsUpdate(StartingRoundsPlayed)
+    currentMoney = StartingMoney
+    currentRoundsPlayed = StartingRoundsPlayed
+    StatsMoneyUpdate(currentMoney)
+    StatsRoundsUpdate(currentRoundsPlayed)
 }
 
 function StatsMoneyUpdate(money) {
