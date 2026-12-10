@@ -1,17 +1,28 @@
+:root {
+    --width-scale: min(700px, 80vw, 80vh);
+    --height-scale: calc(var(--width-scale) * 0.6);
+    --game-title-font-size: min(calc(var(--height-scale) * 0.1), 76px);
+    --title-margin-bottom: calc(var(--height-scale) * 0.25);
+}
+
+
 #Craps-game {
   background-image: url(../images/Casino.jpg);
   background-position: center-top;
   color: white;
+  padding: 1px;
 }
 .craps-game-title {
   text-align: center;
-  margin-top: 100px;
+  margin-bottom: var(--title-margin-bottom);
+  margin-top: calc(calc(100vh - var(--height-scale) - var(--title-margin-bottom) - var(--game-title-font-size)) / 2);
+  font-size: var(--game-title-font-size);
 }
 .craps-game-container {
-    width: min(700px, 80vw);
-    height: min(400px, 60vh);
+    width: var(--width-scale);
+    height: var(--height-scale);
     border: 2px solid white;
-    margin: 50px auto 0 auto;
+    margin: 0 auto;
     background-image: url(../images/Table.jpg);
     background-size: cover;
     background-position: center;
