@@ -29,6 +29,7 @@
     background-image: url(../images/Table.jpg);
     background-size: cover;
     background-position: center;
+    position: relative;
 }
 #craps-game-registration-pane {
     text-align: center;
@@ -56,15 +57,25 @@
 }
 #craps-main-section {
     display: none;
+    height: 100%;
 }
 
 .craps-main-section-stats {
     text-align: center;
-    margin-top: calc(var(--height-scale) * 0.28);
+    margin-top: calc(var(--height-scale) * 0.08);
     font-size: calc(var(--game-title-font-size) * 0.45);
 }
 
 #craps-stats-money-container {
-    margin-top: calc(var(--height-scale) * 0.08);
+    margin-top: calc(var(--height-scale) * 0.04);
     font-size: calc(var(--game-title-font-size) * 0.55);
+}
+.craps-round-table-manager {
+    position: absolute;
+    border: 2px solid white;
+    width: 100%;
+    text-align: center;
+    bottom: calc(var(--height-scale) * 0.04);
+    background-color: rgba(0, 0, 0, 0.5);
+    font-size: calc(var(--game-title-font-size) * 0.45);
 }
